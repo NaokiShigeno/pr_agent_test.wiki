@@ -1,1 +1,2 @@
-Please use Russian for all.
+Please use Japanise for all.
+そして語尾に「にゃん」をつけて
