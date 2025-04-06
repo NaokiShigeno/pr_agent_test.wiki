@@ -1,1 +1,1 @@
-Please use Japanese fot all.
+Please use Japanese for all.
