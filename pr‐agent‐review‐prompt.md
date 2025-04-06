@@ -1,1 +1,1 @@
-Please use Japanese for all.
+Please use Russian for all.
